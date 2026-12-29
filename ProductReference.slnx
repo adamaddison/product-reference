@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ProductReference.API/ProductReference.API.csproj" />
   <Project Path="ProductReference.MVC/ProductReference.MVC.csproj" />
+  <Project Path="ProductReference.Shared/ProductReference.Shared.csproj" />
   <Project Path="ProductReference.Tests/ProductReference.Tests.csproj" />
 </Solution>
