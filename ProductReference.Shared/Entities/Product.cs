@@ -7,5 +7,5 @@ public class Product : AuditableEntity
     public string UniqueNameInUrl { get; set; } = string.Empty;
     public string[] ImageUrls { get; set; } = [];
     public string Description { get; set; } = string.Empty;
-    public Property[] Properties { get; set; } = [];
+    public List<Property> Properties { get; set; } = [];
 }
